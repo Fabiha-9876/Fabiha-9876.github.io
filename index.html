@@ -1,0 +1,414 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Fabiha Jalal</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: fixed masthead rail (left) + scrolling index of work (right); mono sets the metadata, a serif carries the voice */
+:root{
+  --paper:#f4f3ee; --rail:#efede6; --ink:#1c1b17; --muted:#595649; --faint:#8b887b;
+  --line:#dcd9cf; --line-strong:#c7c3b6;
+  --accent:#0f6b6c; --accent-ink:#0b4f50; --accent-weak:#e3ece9;
+  --tag:#2c2a22; --tag-bg:#e7e4da;
+  --maxw:1080px;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#131310; --rail:#17160f; --ink:#ecebe2; --muted:#a6a295; --faint:#706d62;
+  --line:#2a2920; --line-strong:#3a382d;
+  --accent:#64c9c5; --accent-ink:#8fdbd7; --accent-weak:#143130;
+  --tag:#d9d6c8; --tag-bg:#242318;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#131310; --rail:#17160f; --ink:#ecebe2; --muted:#a6a295; --faint:#706d62;
+  --line:#2a2920; --line-strong:#3a382d;
+  --accent:#64c9c5; --accent-ink:#8fdbd7; --accent-weak:#143130;
+  --tag:#d9d6c8; --tag-bg:#242318;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;letter-spacing:-0.003em}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;text-wrap:balance}
+.mono{font-family:var(--mono)}
+
+.shell{max-width:var(--maxw);margin:0 auto;display:grid;grid-template-columns:19rem 1fr;
+  gap:clamp(1.5rem,4vw,4rem);
+  padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+
+/* ---- masthead rail ---- */
+.rail{position:sticky;top:0;align-self:start;height:100vh;height:100dvh;overflow:auto;
+  padding-block:clamp(2rem,5vh,3.4rem) 1.5rem;display:flex;flex-direction:column;gap:1.5rem}
+.portrait{width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center;border:1px solid var(--line-strong);background:var(--rail)}
+.mark{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.name{font-family:var(--serif);font-weight:500;font-size:clamp(2.3rem,3.3vw,2.9rem);line-height:.98;
+  letter-spacing:-0.018em}
+.name .b{display:block}
+.title{color:var(--muted);font-size:.96rem;line-height:1.45;max-width:17rem}
+.title em{font-family:var(--serif);font-style:italic;color:var(--ink)}
+.rail-contact{display:flex;flex-direction:column;gap:.45rem;font-size:.86rem}
+.rail-contact a,.rail-contact span{display:flex;gap:.6rem;align-items:baseline;color:var(--muted)}
+.rail-contact .lab{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);width:3.4rem;flex:none}
+.rail-contact a:hover{color:var(--accent)}
+.rail-contact .val{color:var(--ink)}
+.idx{display:flex;flex-direction:column;gap:.1rem;margin-top:.3rem;border-top:1px solid var(--line);padding-top:1.1rem}
+.idx a{display:flex;gap:.7rem;align-items:baseline;font-size:.92rem;color:var(--muted);padding:.22rem 0}
+.idx a .n{font-family:var(--mono);font-size:.7rem;color:var(--faint)}
+.idx a:hover{color:var(--accent)}
+.idx a:hover .n{color:var(--accent)}
+.rail-foot{margin-top:auto;display:flex;align-items:center;gap:.8rem;padding-top:1.2rem}
+.tbtn{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.34rem .7rem;cursor:pointer}
+.tbtn:hover{color:var(--accent);border-color:var(--accent)}
+
+/* ---- content ---- */
+.content{padding-block:clamp(2rem,5vh,3.4rem) 3rem;min-width:0}
+.sec{padding-block:2.6rem;border-top:1px solid var(--line)}
+.sec:first-child{border-top:none;padding-top:.4rem}
+.eyebrow{font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);
+  display:flex;align-items:center;gap:.7rem;margin-bottom:1.5rem}
+.eyebrow::before{content:attr(data-n);color:var(--accent)}
+.eyebrow::after{content:"";height:1px;flex:1;background:var(--line)}
+
+.statement{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,2.7vw,2.05rem);line-height:1.32;
+  letter-spacing:-0.012em;max-width:26ch;margin:0}
+.statement em{font-style:italic;color:var(--accent-ink)}
+.lead{color:var(--muted);font-size:1rem;max-width:62ch;margin:1.3rem 0 0}
+
+/* entries */
+.row{display:grid;grid-template-columns:1fr auto;gap:.15rem 1.2rem;align-items:baseline;
+  padding:1.1rem 0;border-top:1px dashed var(--line)}
+.row:first-of-type{border-top:none;padding-top:0}
+.row .t{font-family:var(--serif);font-weight:600;font-size:1.18rem;letter-spacing:-0.01em;line-height:1.2}
+.row .when{font-family:var(--mono);font-size:.74rem;color:var(--faint);white-space:nowrap;letter-spacing:.02em}
+.row .org{grid-column:1/-1;color:var(--muted);font-style:italic;font-size:.95rem;margin-top:.1rem}
+.row .meta{grid-column:1/-1;color:var(--muted);font-size:.95rem;margin-top:.25rem;max-width:64ch}
+.row ul{grid-column:1/-1;margin:.5rem 0 0;padding-left:1.05rem;color:var(--muted);font-size:.95rem}
+.row ul li{margin:.3rem 0}
+.row ul li em{font-style:italic;color:var(--ink);font-family:var(--serif)}
+
+/* publications as a reference index */
+.thesis{border-left:2px solid var(--accent);padding:.1rem 0 .1rem 1rem;margin-bottom:.4rem;color:var(--muted);
+  font-size:.96rem;max-width:64ch}
+.thesis b{color:var(--ink)}
+.thesis em{font-family:var(--serif);font-style:italic;color:var(--ink)}
+.cat{font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);
+  margin:2rem 0 .2rem;display:flex;align-items:center;gap:.6rem}
+.cat::after{content:"";height:1px;flex:1;background:var(--line)}
+.ref{display:grid;grid-template-columns:2.2rem 1fr;gap:0 .6rem;padding:1.15rem 0;border-top:1px solid var(--line)}
+.ref .num{font-family:var(--mono);font-size:.82rem;color:var(--accent);padding-top:.15rem}
+.ref h3{font-family:var(--serif);font-weight:600;font-size:1.16rem;line-height:1.26;letter-spacing:-0.01em}
+.ref .venue{font-family:var(--mono);font-size:.76rem;color:var(--muted);margin-top:.4rem;line-height:1.5}
+.ref .venue .status{color:var(--accent-ink)}
+.ref .venue .who{color:var(--faint)}
+.ref .sum{color:var(--muted);font-size:.95rem;margin-top:.5rem;max-width:64ch}
+
+/* skills */
+.sk{display:grid;grid-template-columns:1fr;gap:1rem}
+.sk .srow{display:grid;grid-template-columns:11rem 1fr;gap:.3rem 1.2rem;align-items:baseline;
+  padding-top:1rem;border-top:1px dashed var(--line)}
+.sk .srow:first-child{border-top:none;padding-top:0}
+.sk .k{font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.sk .v{color:var(--ink);font-size:.96rem;line-height:1.7}
+.sk .v span{color:var(--muted)}
+.sk .v b{font-weight:400;color:var(--ink)}
+
+/* honors + contact */
+.honor{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;align-items:baseline;padding:.85rem 0;
+  border-top:1px dashed var(--line)}
+.honor:first-of-type{border-top:none;padding-top:0}
+.honor .t{font-size:1rem}.honor .t b{font-family:var(--serif);font-weight:600;font-size:1.1rem}
+.honor .when{font-family:var(--mono);font-size:.74rem;color:var(--faint)}
+.contact .big{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,6vw,3.2rem);line-height:1.05;
+  letter-spacing:-0.02em;display:inline-block;margin-top:.4rem;border-bottom:2px solid var(--accent-weak)}
+.contact .big:hover{border-bottom-color:var(--accent)}
+.contact p{color:var(--muted);max-width:52ch}
+.sig{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;color:var(--faint);margin-top:2.6rem}
+
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr;gap:0}
+  .rail{position:static;height:auto;overflow:visible;border-bottom:1px solid var(--line);
+    padding-bottom:1.8rem}
+  .idx{display:none}
+  .rail-foot{margin-top:.4rem}
+  .content{padding-top:2rem}
+}
+@media (max-width:520px){
+  .row{grid-template-columns:1fr}.row .when{order:2}
+  .sk .srow{grid-template-columns:1fr}
+  .ref{grid-template-columns:1.8rem 1fr}
+}
+@media (prefers-reduced-motion:no-preference){
+  a,.tbtn{transition:color .15s ease,border-color .15s ease}
+}
+</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+
+<div class="shell">
+  <aside class="rail">
+    <img class="portrait" src="fabiha_portrait.jpg" width="640" height="640" alt="Portrait of Fabiha Jalal" loading="lazy">
+    <div class="mark">Researcher · Applied AI · FinTech</div>
+    <h1 class="name"><span class="b">Fabiha</span><span class="b">Jalal</span></h1>
+    <p class="title">Incoming <em>Ph.D.</em> in Management Information Systems, University of Illinois Chicago. Working with Prof. J. C. Westland on data-driven measurement and decision-making across crypto forensics, informal-economy mapping, and platform strategy.</p>
+    <div class="rail-contact">
+      <a href="mailto:fjala@uic.edu"><span class="lab">Mail</span><span class="val">fjala@uic.edu</span></a>
+      <a href="https://linkedin.com/in/fabiha-jalal-b2847a207" target="_blank" rel="noopener"><span class="lab">In</span><span class="val">fabiha-jalal</span></a>
+      <a href="https://github.com/Fabiha-9876" target="_blank" rel="noopener"><span class="lab">Git</span><span class="val">Fabiha-9876</span></a>
+      <span><span class="lab">Tel</span><span class="val">+1 (312) 399 6117</span></span>
+    </div>
+    <nav class="idx">
+      <a href="#focus"><span class="n">01</span>Research Focus</a>
+      <a href="#education"><span class="n">02</span>Education</a>
+      <a href="#publications"><span class="n">03</span>Publications</a>
+      <a href="#experience"><span class="n">04</span>Experience</a>
+      <a href="#projects"><span class="n">05</span>Projects &amp; Service</a>
+      <a href="#skills"><span class="n">06</span>Methods &amp; Skills</a>
+      <a href="#honors"><span class="n">07</span>Honors</a>
+      <a href="#contact"><span class="n">08</span>Contact</a>
+    </nav>
+    <div class="rail-foot">
+      <button class="tbtn" id="themeBtn" type="button" aria-label="Toggle theme">Theme</button>
+    </div>
+  </aside>
+
+  <main class="content">
+    <section class="sec" id="focus">
+      <div class="eyebrow" data-n="01">Research Focus</div>
+      <p class="statement">I look for the activity that <em>official records miss</em>, and I'm upfront about where my methods run out.</p>
+      <p class="lead">I work with Prof. J. Christopher Westland at UIC on a few data-heavy projects. One follows illicit money through cryptocurrency networks. Another uses satellite imagery to map Yucatán's informal economy, the activity that payroll and tax records never capture. A third reads 558 million Beijing bike-share trips to see how a platform and a city move together. On my own I work on security analytics and on getting language models to turn messy software feedback into something teams can act on. Before research I spent two years as a software and QA engineer at Nagad, Bangladesh's largest mobile financial services platform.</p>
+    </section>
+
+    <section class="sec" id="education">
+      <div class="eyebrow" data-n="02">Education</div>
+      <div class="row">
+        <div class="t">Ph.D., Management Information Systems</div>
+        <div class="when">2027–Present</div>
+        <div class="meta">University of Illinois Chicago (UIC), College of Business Administration. CBA Doctoral Fellowship, a fully funded doctoral award with Graduate Assistantship.</div>
+      </div>
+      <div class="row">
+        <div class="t">B.Sc., Computer Science and Engineering</div>
+        <div class="when">2019–2023</div>
+        <div class="meta">Islamic University of Technology (IUT), Bangladesh. CGPA 3.77 / 4.00, with Honors.</div>
+      </div>
+    </section>
+
+    <section class="sec" id="publications">
+      <div class="eyebrow" data-n="03">Publications &amp; Manuscripts</div>
+      <p class="thesis"><b>Undergraduate thesis.</b> <em>An Efficient Feature Extraction Method for Static Malware Analysis Using PE Header Files.</em> A classifier built from Windows executable-header fields, correlation-based feature selection, and dimensionality reduction. It seeded the PE-header studies below.</p>
+
+      <div class="cat">Accepted</div>
+      <article class="ref">
+        <div class="num">01</div>
+        <div>
+          <h3>Semantic Feature Extraction from PE Headers for Malware Classification</h3>
+          <div class="venue">SECRYPT · Intl. Conference on Security and Cryptography &nbsp;·&nbsp; <span class="status">Accepted</span></div>
+          <p class="sum">Builds malware-classification features from relationships between PE-header fields, paired with ensemble classifiers.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">02</div>
+        <div>
+          <h3>Fast-then-Deep PE-Header Malware Detection: A Multi-Task and Cross-Source Study</h3>
+          <div class="venue">ICMLA · IEEE Intl. Conf. on Machine Learning and Applications &nbsp;·&nbsp; <span class="status">Accepted</span></div>
+          <p class="sum">Compares header-based and deeper malware classifiers across sources, and shows that tuning the cascade threshold on test data inflates the reported speedup by 1.8×.</p>
+        </div>
+      </article>
+
+      <div class="cat">Submitted / under review</div>
+      <article class="ref">
+        <div class="num">03</div>
+        <div>
+          <h3>IssueSpec: A Decision-Centred Dataset and Typed Translation Method for App-Review Triage</h3>
+          <div class="venue">Array (Elsevier) &nbsp;·&nbsp; <span class="status">Submitted</span> &nbsp;·&nbsp; <span class="who">first author, with Prof. Hasan Mahmud</span></div>
+          <p class="sum">A typed method and decision-centred dataset that turn app reviews into auditable issue reports. On 215,583 reviews a verified anchor raises agreement (κ 0.163→0.592) and type routing lifts template-fill (0.69→0.96); a controlled re-run finds no downstream reply-quality gain.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">04</div>
+        <div>
+          <h3>The Limits of Blockchain Forensics: Deconstructing the Mythologies of Automated Governance</h3>
+          <div class="venue">Management Science, Information Systems Dept. · INFORMS &nbsp;·&nbsp; <span class="status">Submitted</span> &nbsp;·&nbsp; <span class="who">with Dr. J. C. Westland</span></div>
+          <p class="sum">Pairs graph models of illicit cryptocurrency flows with market data to probe how illicit activity relates to market behavior and risk.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">05</div>
+        <div>
+          <h3>Decompiled Code for Malware Attribution: Fixing Lifting Pitfalls and Builder Shortcuts</h3>
+          <div class="venue">ESORICS · European Symposium on Research in Computer Security &nbsp;·&nbsp; <span class="status">Submitted</span></div>
+          <p class="sum">Explains why appending decompiled code to PE-header classifiers fails, then fuses cleaned .NET bytecode with calibrated probabilities to raise code attribution by 6.14 pp under tampering and obfuscation.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">06</div>
+        <div>
+          <h3>Economías informales, el Tren Maya y la complejidad espacial de la economía política de Yucatán</h3>
+          <div class="venue">Estudios Económicos &nbsp;·&nbsp; <span class="status">Submitted</span> &nbsp;·&nbsp; <span class="who">with Dr. J. C. Westland</span></div>
+          <p class="sum">Fuses nighttime-satellite radiometry, 146,384 DENUE firms, and INEGI microdata to find where public investment in Yucatán raises fiscal return under 56.4% informality. Targeted stimulus returns 2.62–5.20×, and freight conversion lifts the Tren Maya from 0.42× to 3.85×.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">07</div>
+        <div>
+          <h3>Empty Passenger Cars and Factories Without Rails: The Paradox of Public Investment in Yucatán</h3>
+          <div class="venue">Nexos (Economía y Sociedad) &nbsp;·&nbsp; <span class="status">Submitted</span> &nbsp;·&nbsp; <span class="who">with Dr. J. C. Westland</span></div>
+          <p class="sum">A policy-audience account of the Yucatán study, on why a micro-enterprise economy (86.7%) needs satellite measurement to guide industrial policy, and how the Tren Maya's passenger-only design strands nearby freight.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">08</div>
+        <div>
+          <h3>From Capacity Flooding to Closed-Fleet Logistics: Platform Strategy, Competing-Risks Spatial Matching, and Batch Vehicle Routing Across 558 Million Dockless Bicycle Trips</h3>
+          <div class="venue">Management Science, Information Systems Dept. · INFORMS &nbsp;·&nbsp; <span class="status">Submitted</span> &nbsp;·&nbsp; <span class="who">with Dr. J. C. Westland</span></div>
+          <p class="sum">From 557.8M Mobike trips around Beijing's 2017 fleet-cap moratorium, traces a platform shifting from capacity flooding to closed-fleet logistics, and argues that ring-differentiated quotas with corral routing beat both flooding and uniform caps.</p>
+        </div>
+      </article>
+      <article class="ref">
+        <div class="num">09</div>
+        <div>
+          <h3>Conservative Potentials, Simplicial Percolation, and Last-Mile Rail Integration Across 558 Million Urban Bicycle Trips</h3>
+          <div class="venue">Transportation Research Part C (Elsevier) &nbsp;·&nbsp; <span class="status">Submitted</span> &nbsp;·&nbsp; <span class="who">with Dr. J. C. Westland &amp; Dr. Dafei Yin</span></div>
+          <p class="sum">Decomposes net bicycle flux across the 557.8M-trip census and 245 subway stations via Helmholtz–Hodge theory. Most daytime flow self-clears, predawn thinning triggers a percolation transition, and commuter responses are identified with within-rider fixed effects and spatial difference-in-differences.</p>
+        </div>
+      </article>
+
+      <div class="cat">Research in progress</div>
+      <article class="ref">
+        <div class="num">→</div>
+        <div>
+          <h3>Yucatán Connectome: hybrid economic complexity mapping of the informal economy</h3>
+          <div class="venue">Ongoing &nbsp;·&nbsp; <span class="who">with Dr. J. C. Westland</span></div>
+          <p class="sum">Comparing satellite estimates of activity in Yucatán with INEGI registries to surface the informal economy, using economic-complexity measures to study local production.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="sec" id="experience">
+      <div class="eyebrow" data-n="04">Experience</div>
+      <div class="row">
+        <div class="t">Volunteer ML/AI Engineer</div>
+        <div class="when">Sep 2026–Present</div>
+        <div class="org">BossBetterAI, U.S. startup building AI tools for real estate and care management</div>
+        <ul>
+          <li>Building <em>FollowThrough</em>, which extracts commitments from realtor–client calls and tracks who follows up, on what, and by when.</li>
+          <li>Added human approval and an audit trail; helping set integration, consent, and pilot-evaluation criteria.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="t">Mgmt Trainee → Senior Software Engineer → Assistant Lead Engineer</div>
+        <div class="when">Aug 2023–Nov 2025</div>
+        <div class="org">Nagad / Nagad Digital Bank, Bangladesh</div>
+        <ul>
+          <li>Tested payments, remittances, and bank integrations on a platform serving tens of millions.</li>
+          <li>Built CI/CD validation checks; tracked defects and reliability across modules.</li>
+          <li>Led security and compliance releases (PIN-harvesting safeguards, SSL upgrades, device whitelisting).</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="t">Adjunct Lecturer</div>
+        <div class="when">May–Oct 2024</div>
+        <div class="org">BRAC University, Dhaka, Bangladesh</div>
+        <ul>
+          <li>Taught Operating Systems and Microprocessors labs; set and graded coursework and projects.</li>
+          <li>Advised student teams through implementation and final demos.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="t">Intern, Network and Support Division</div>
+        <div class="when">Oct–Dec 2021</div>
+        <div class="org">Integrated Software and Technologies Ltd., Dhaka, Bangladesh</div>
+        <ul>
+          <li>Troubleshot client networks and resolved technical support requests.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec" id="projects">
+      <div class="eyebrow" data-n="05">Projects &amp; Service</div>
+      <div class="row">
+        <div class="t">BugReportAnalyzer · Bug Classification &amp; Backlog Analysis</div>
+        <div class="when">Feb 2026–Present</div>
+        <ul>
+          <li>Agent-based pipeline for bug classification, backlog aging, and resolution tracking, with logged actions and a human override.</li>
+          <li>A local classifier handles confident cases; uncertain reports route to an LLM to limit cost.</li>
+          <li>On 3,764 real reports the ensemble did not beat logistic regression, and duplicate detection reached 3.7% precision.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="t">ATMD Data Migration</div>
+        <div class="when">May–Jul 2024</div>
+        <div class="org">Nagad</div>
+        <ul>
+          <li>Led migration testing for millions of records across seven modules with 1,000+ balance and ledger checks.</li>
+          <li>Caught a transaction discrepancy that would have mis-stated balances for thousands of users.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="t">Zephyr End-to-End Testing &amp; Phoenix Quality Control</div>
+        <div class="when">Aug 2023–Apr 2024</div>
+        <div class="org">Nagad</div>
+        <ul>
+          <li>Ran 11,000+ test cases (10% of the suite) across 12+ modules; caught 120+ defects before release.</li>
+        </ul>
+      </div>
+      <div class="row">
+        <div class="t">Presenter</div>
+        <div class="when">2026</div>
+        <div class="org">SECRYPT 2026 &nbsp;·&nbsp; IEEE ICMLA 2026</div>
+        <div class="meta">Presented the two PE-header malware papers.</div>
+      </div>
+      <div class="row">
+        <div class="t">Reviewer</div>
+        <div class="when">2026</div>
+        <div class="org">IEEE ICMLA 2026</div>
+        <div class="meta">Reviewed machine-learning submissions.</div>
+      </div>
+    </section>
+
+    <section class="sec" id="skills">
+      <div class="eyebrow" data-n="06">Methods &amp; Skills</div>
+      <div class="sk">
+        <div class="srow"><div class="k">Quant methods</div><div class="v"><b>Statistical modeling</b>, <span>regression &amp; classification, PCA &amp; dimensionality reduction, ensemble methods, graph neural networks, multi-task learning</span></div></div>
+        <div class="srow"><div class="k">AI / NLP</div><div class="v"><b>Large language models</b>, <span>transformers, embeddings, knowledge graphs, sentiment &amp; aspect analysis</span></div></div>
+        <div class="srow"><div class="k">Programming</div><div class="v"><b>Python</b>, <span>C++, Java</span></div></div>
+        <div class="srow"><div class="k">Data &amp; ML tools</div><div class="v"><b>PyTorch</b>, <span>PyTorch Geometric, scikit-learn, pandas, NumPy, MATLAB, MySQL, MongoDB, Git, Docker</span></div></div>
+        <div class="srow"><div class="k">Infrastructure</div><div class="v"><span>Linux GPU servers, CUDA, SSH, virtualenv, rsync</span></div></div>
+      </div>
+    </section>
+
+    <section class="sec" id="honors">
+      <div class="eyebrow" data-n="07">Honors &amp; Awards</div>
+      <div class="honor"><div class="t"><b>CBA Doctoral Fellowship</b>, fully funded doctoral award with Graduate Assistantship, University of Illinois Chicago</div><div class="when">2027</div></div>
+      <div class="honor"><div class="t"><b>OIC Partial Scholarship</b> (merit-based), Islamic University of Technology</div><div class="when">2019</div></div>
+    </section>
+
+    <section class="sec contact" id="contact">
+      <div class="eyebrow" data-n="08">Contact</div>
+      <p>Happy to talk about trustworthy AI, security analytics, and decision support. The surest way to reach me is email.</p>
+      <a class="big" href="mailto:fjala@uic.edu">fjala@uic.edu</a>
+      <div class="sig">Fabiha Jalal · University of Illinois Chicago</div>
+    </section>
+  </main>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  function cur(){try{return localStorage.getItem('fj-theme')}catch(e){return null}}
+  function sysDark(){return window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches}
+  function apply(t){ if(t==='dark'||t==='light'){root.setAttribute('data-theme',t)} else {root.removeAttribute('data-theme')} }
+  apply(cur());
+  btn&&btn.addEventListener('click',function(){
+    var isDark = root.getAttribute('data-theme')==='dark' || (!root.getAttribute('data-theme') && sysDark());
+    var next = isDark?'light':'dark';
+    apply(next);
+    try{localStorage.setItem('fj-theme',next)}catch(e){}
+  });
+})();
+</script>
+
+</body></html>
